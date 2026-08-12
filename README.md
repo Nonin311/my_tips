@@ -71,6 +71,3 @@ pyinstaller my_tips.spec
 | `Ctrl + Shift + Z` | 最小化窗口 |
 | `Ctrl + Shift + X` | 全屏窗口 |
 
-## License
-
-MIT
