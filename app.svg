@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1f2e"/>
+      <stop offset="100%" stop-color="#0f1319"/>
+    </linearGradient>
+    <linearGradient id="bulb" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="40%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 圆角方形背景 -->
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bg)"/>
+
+  <!-- 光晕 -->
+  <ellipse cx="128" cy="168" rx="70" ry="30" fill="url(#glow)"/>
+
+  <!-- 灯座 -->
+  <rect x="104" y="162" width="48" height="10" rx="3" fill="#94a3b8"/>
+  <rect x="96" y="172" width="64" height="7" rx="3" fill="#64748b"/>
+
+  <!-- 灯座底环 -->
+  <rect x="88" y="179" width="80" height="6" rx="3" fill="#475569"/>
+
+  <!-- 灯泡主体 -->
+  <path d="M128 62
+    C88 62 70 92 64 112
+    C58 132 62 148 70 158
+    C76 165 82 160 90 158
+    C90 168 100 172 110 172
+    L146 172
+    C156 172 166 168 166 158
+    C174 160 180 165 186 158
+    C194 148 198 132 192 112
+    C186 92 168 62 128 62Z"
+    fill="url(#bulb)"/>
+
+  <!-- 灯泡高光 -->
+  <ellipse cx="120" cy="98" rx="28" ry="34" fill="#fef3c7" opacity="0.5"/>
+  <ellipse cx="115" cy="85" rx="12" ry="16" fill="#ffffff" opacity="0.35"/>
+
+  <!-- 灯丝 -->
+  <line x1="108" y1="155" x2="112" y2="143" stroke="#b45309" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="148" y1="155" x2="144" y2="143" stroke="#b45309" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M114 138 Q128 128 142 138" stroke="#b45309" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

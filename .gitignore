@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# PyInstaller
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (optional — uncomment if you prefer not to share personal data)
+# my_tips.json
+# my_settings.json
